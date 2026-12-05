@@ -1,0 +1,23 @@
+{
+  "about.qmd": {
+    "about.html": "6fbd99a4"
+  },
+  "index.qmd": {
+    "index.html": "0b6b0206"
+  },
+  "posts/post-with-code/index.qmd": {
+    "index.html": "32131853"
+  },
+  "posts/welcome/index.qmd": {
+    "index.html": "f6e685d7"
+  },
+  "CV.qmd": {
+    "CV.html": "df609e84"
+  },
+  "index_old.qmd": {
+    "index_old.html": "019325b2"
+  },
+  "Portfolio.qmd": {
+    "Portfolio.html": "c1bc54b5"
+  }
+}

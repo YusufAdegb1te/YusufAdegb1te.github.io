@@ -1,0 +1,13 @@
+---
+title: "Project 2 title"
+author: "Yusuf Adelowo Adegbite"
+date: "2026-12-05"
+categories: [news, code, analysis, r]
+image: "image.jpg"
+---
+
+My second project in a quarto blog 
+
+```{r}
+1 + 1
+```

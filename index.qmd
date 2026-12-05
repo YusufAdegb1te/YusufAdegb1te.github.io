@@ -1,0 +1,16 @@
+---
+title: "Yusuf Adelowo Adegbite"
+image: my picture.jpeg
+about:
+  template: jolla
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/Yusuf Adegbite
+    - icon: github
+      text: Github
+      href: https://github.com/YusufAdegb1te
+
+---
+
+Yusuf Adegbite is a Doctor of Pharmacy (PharmD) student at the University of Ibadan, Nigeria, with a strong interest in drug discovery, pharmacology and oncology. He combines computational drug design, including molecular docking and protein preparation, with hands-on laboratory work, because he believes new medicines need both. He is proficient in R for data analysis and a member of the PharmaUI Research Club. He has also served as an Honourable Member of the Student Representative Council and volunteered in public health outreach programmes. He aims to build a career in research that leads to safe, effective and accessible medicines.

@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "project 1 title",
+    "section": "",
+    "text": "my first project in a quarto blog\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+  },
+  {
+    "objectID": "Portfolio.html",
+    "href": "Portfolio.html",
+    "title": "My_portfolio",
+    "section": "",
+    "text": "Project 2 title\n\n\n\nnews\n\ncode\n\nanalysis\n\nr\n\n\n\n\n\n\n\n\n\nDec 5, 2026\n\n\nYusuf Adelowo Adegbite\n\n\n\n\n\n\n\n\n\n\n\n\nproject 1 title\n\n\n\ncodes\n\nnews\n\nanalysis\n\nr\n\n\n\n\n\n\n\n\n\nDec 2, 2026\n\n\nYusuf Adelowo Adegbite\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Yusuf Adelowo Adegbite",
+    "section": "",
+    "text": "Yusuf Adegbite is a Doctor of Pharmacy (PharmD) student at the University of Ibadan, Nigeria, with a strong interest in drug discovery, pharmacology and oncology. He combines computational drug design, including molecular docking and protein preparation, with hands-on laboratory work, because he believes new medicines need both. He is proficient in R for data analysis and a member of the PharmaUI Research Club. He has also served as an Honourable Member of the Student Representative Council and volunteered in public health outreach programmes. He aims to build a career in research that leads to safe, effective and accessible medicines."
+  },
+  {
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "Post With Code",
+    "section": "",
+    "text": "This is a post with executable code.\n\n1 + 1\n\n[1] 2"
+  }
+]
