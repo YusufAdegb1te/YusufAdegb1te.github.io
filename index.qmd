@@ -6,7 +6,7 @@ about:
   links:
     - icon: linkedin
       text: LinkedIn
-      href: https://linkedin.com/Yusuf Adegbite
+      href: https://linkedin.com/in/yusuf-adegbite-a872ba3b4
     - icon: github
       text: Github
       href: https://github.com/YusufAdegb1te
