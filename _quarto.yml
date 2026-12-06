@@ -15,11 +15,10 @@ website:
       - text: "CV"
         file: CV.qmd
     right:
-      - about.qmd
       - icon: github
         href: https://github.com/YusufAdegb1te
       - icon: linkedin
-        href: https://linkedin.com/Yusuf Adegbite
+        href: https://linkedin.com/yusuf-adegbite-a872ba3b4
 format:
   html:
     theme:
